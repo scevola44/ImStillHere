@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # generated on every dev/build by scripts/fetch-github-projects.mjs
 src/data/projects.json
+
+# LaTeX build output
+resume/build/
