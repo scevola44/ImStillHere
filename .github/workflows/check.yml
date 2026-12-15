@@ -1,0 +1,47 @@
+name: Check pull request
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  resume:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build resumes
+        run: make -B -C resume
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resumes
+          path: public/*.pdf
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run build
+
+      - name: Check resume download links
+        run: |
+          for page in dist/index.html:Alberto_Bandini-Resume.pdf dist/it/index.html:Alberto_Bandini-Resume-IT.pdf; do
+            grep -q "href=\"[^\"]*${page#*:}\"" "${page%:*}"
+            test -s "dist/${page#*:}"
+          done

@@ -46,6 +46,7 @@ runs the GitHub fetch, builds the site, and publishes it to GitHub Pages.
 
 ## Resume PDF
 
-The "Download PDF" button on the home page links to `Alberto-Bandini-Resume.pdf`
-relative to the site root. Drop the compiled PDF into `public/` to make it
-available — Astro copies everything in `public/` verbatim into the build output.
+The LaTeX sources live in [`resume/`](resume/). Run `make -C resume` to rebuild
+`public/Alberto_Bandini-Resume.pdf` (English) and
+`public/Alberto_Bandini-Resume-IT.pdf` (Italian), which the site's download
+buttons link to.
