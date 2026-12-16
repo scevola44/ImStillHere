@@ -90,6 +90,11 @@
   {\bfseries\large #1}\hfill\pill{#4}\par\nopagebreak\vspace{1pt}
   {\bfseries\color{accent}#2}{\color{muted}\enspace·\enspace#3}\par\nopagebreak
 }
+% \project{name}{role}{dates}: like \job, on a single line
+\newcommand{\project}[3]{%
+  \par\addvspace{6pt}
+  {\bfseries\large #1}{\color{muted}\enspace·\enspace#2}\hfill\pill{#3}\par\nopagebreak
+}
 % \degree{title}{school}{year}
 \newcommand{\degree}[3]{%
   {\bfseries\large #1}\hfill\pill{#3}\par\vspace{1pt}

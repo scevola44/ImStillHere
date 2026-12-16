@@ -7,7 +7,7 @@
       "city": "Parma",
       "countryCode": "IT"
     },
-    "summary": "Full-Stack Developer with 7+ years of experience across finance and e-commerce. Specialised in the Microsoft stack, with a track record of modernising legacy systems and leading cross-functional teams. Currently working as Developer Specialist at Moltiply Group on large-scale financial applications for major banking clients."
+    "summary": "Full-Stack Developer with 7+ years of experience across finance and e-commerce. Specialised in the Microsoft stack, with a track record of modernising legacy systems and leading cross-functional teams. Currently working as Developer Specialist at Moltiply Group on large-scale financial applications for major banking clients. Outside work, designs and runs a personal self-hosted infrastructure, complementing development expertise with hands-on systems, networking and security experience."
   },
   "work": [
     {
@@ -65,6 +65,21 @@
       "skills": ["Anti-fraud", "Banking", "Operations"]
     }
   ],
+  "projects": [
+    {
+      "name": "Home Lab & Self-Hosted Infrastructure",
+      "roles": ["Designer & Administrator"],
+      "location": "Parma, IT",
+      "highlights": [
+        "Designed, built and maintain a Proxmox virtualisation platform (VMs and LXC containers) running ~20 self-hosted services, including Gitea, n8n, Home Assistant, Immich, Paperless and Jellyfin, owning the full lifecycle from hardware planning and sizing to deployment, updates and backups.",
+        "Engineered the network end to end: OPNsense firewall, VLAN segmentation on an FTTH line, reverse proxying (Nginx Proxy Manager), key-based SSH access and Wi-Fi infrastructure. Designed for minimal exposure, keeping sensitive data separate from internet-facing services.",
+        "Built storage for reliability: mirrored disks on HBA controllers with disk-health monitoring, plus managed Docker updates and image backups.",
+        "Diagnose problems that span several layers (proxy timeouts, SSH authentication failures, faults that cross services) by tracing the root cause through network, host and application.",
+        "Prototyped integrations on the platform: an Open Banking (PSD2) connection through Enable Banking, chosen after comparing aggregators on cost, viability and risk and tested in sandbox; a Dockerised Telegram bot integrated with Git; and local-LLM experiments (LM Studio) with RAG and semantic search."
+      ],
+      "keywords": ["Proxmox", "LXC", "Docker", "OPNsense", "VLANs", "Nginx Proxy Manager", "Linux"]
+    }
+  ],
   "education": [
     {
       "institution": "University of Parma",
@@ -81,12 +96,12 @@
       "keywords": ["C#", ".NET", "Python", "SQL", "JavaScript", "Angular", "React", "Swift"]
     },
     {
-      "category": "Tools",
-      "keywords": ["Git", "SVN", "Azure", "Office", "Linux", "Docker"]
+      "category": "Infrastructure & Ops",
+      "keywords": ["Linux", "Proxmox / LXC", "Docker", "OPNsense", "VLANs", "Reverse proxy", "Storage & backups"]
     },
     {
-      "category": "Technical Skills",
-      "keywords": ["System Administration", "Networking", "Container Management"]
+      "category": "Tools",
+      "keywords": ["Git", "SVN", "Azure", "Azure DevOps", "Gitea", "Office", "AI coding agents", "Local LLMs"]
     },
     {
       "category": "Methodologies",

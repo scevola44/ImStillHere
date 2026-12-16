@@ -20,6 +20,8 @@ export const it: Translations = {
     description: 'Esperienza, formazione e competenze. Scarica il PDF completo per la versione estesa.',
     downloadPdf: 'Scarica PDF',
     experience: 'Esperienza',
+    projects: 'Progetti Personali',
+    ongoing: 'In corso',
     education: 'Formazione',
     skills: 'Competenze',
     languages: 'Lingue',

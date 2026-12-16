@@ -18,6 +18,8 @@ export const en = {
     description: 'Experience, education, and skills. Download the full PDF for the long version.',
     downloadPdf: 'Download PDF',
     experience: 'Experience',
+    projects: 'Independent Projects',
+    ongoing: 'Ongoing',
     education: 'Education',
     skills: 'Skills',
     languages: 'Languages',
