@@ -7,7 +7,7 @@
       "city": "Parma",
       "countryCode": "IT"
     },
-    "summary": "Full-Stack Developer with 7+ years of experience across finance and e-commerce. Specialised in the Microsoft stack, with a track record of modernising legacy systems and leading cross-functional teams. Currently working as Developer Specialist at Moltiply Group on large-scale financial applications for major banking clients. Outside work, designs and runs a personal self-hosted infrastructure, complementing development expertise with hands-on systems, networking and security experience."
+    "summary": "I'm a Full-Stack Developer with 7+ years of experience across finance and e-commerce. I specialise in the Microsoft stack, with a track record of modernising legacy systems and leading cross-functional teams. I currently work as Developer Specialist at Moltiply Group on large-scale financial applications for major banking clients. Outside work, I design and run my own self-hosted infrastructure, which gives me hands-on systems, networking and security experience."
   },
   "work": [
     {
@@ -70,13 +70,7 @@
       "name": "Home Lab & Self-Hosted Infrastructure",
       "roles": ["Designer & Administrator"],
       "location": "Parma, IT",
-      "highlights": [
-        "Designed, built and maintain a Proxmox virtualisation platform (VMs and LXC containers) running ~20 self-hosted services, including Gitea, n8n, Home Assistant, Immich, Paperless and Jellyfin, owning the full lifecycle from hardware planning and sizing to deployment, updates and backups.",
-        "Engineered the network end to end: OPNsense firewall, VLAN segmentation on an FTTH line, reverse proxying (Nginx Proxy Manager), key-based SSH access and Wi-Fi infrastructure. Designed for minimal exposure, keeping sensitive data separate from internet-facing services.",
-        "Built storage for reliability: mirrored disks on HBA controllers with disk-health monitoring, plus managed Docker updates and image backups.",
-        "Diagnose problems that span several layers (proxy timeouts, SSH authentication failures, faults that cross services) by tracing the root cause through network, host and application.",
-        "Prototyped integrations on the platform: an Open Banking (PSD2) connection through Enable Banking, chosen after comparing aggregators on cost, viability and risk and tested in sandbox; a Dockerised Telegram bot integrated with Git; and local-LLM experiments (LM Studio) with RAG and semantic search."
-      ],
+      "description": "I designed, built and maintain a Proxmox virtualisation platform (VMs and LXC containers) that runs around 20 self-hosted services, including Gitea, n8n, Home Assistant, Immich, Paperless and Jellyfin. I own the whole lifecycle, from planning and sizing the hardware to deployment, updates and backups, with mirrored disks on HBA controllers and disk-health monitoring keeping the data safe.\n\nI built the network end to end as well: an OPNsense firewall, VLAN segmentation on an FTTH line, reverse proxying with Nginx Proxy Manager, key-based SSH and the Wi-Fi infrastructure. It is designed for minimal exposure, so sensitive data stays separate from anything that faces the internet. When something breaks across layers, such as proxy timeouts, SSH authentication failures or faults that span several services, I trace it to the root cause through network, host and application.\n\nI also use the platform to prototype: an Open Banking (PSD2) integration through Enable Banking, which I chose after comparing aggregators on cost, viability and risk and tested in sandbox; a Dockerised Telegram bot integrated with Git; and local LLMs (LM Studio) for RAG and semantic search.",
       "keywords": ["Proxmox", "LXC", "Docker", "OPNsense", "VLANs", "Nginx Proxy Manager", "Linux"]
     }
   ],

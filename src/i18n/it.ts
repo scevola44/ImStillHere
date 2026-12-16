@@ -21,7 +21,6 @@ export const it: Translations = {
     downloadPdf: 'Scarica PDF',
     experience: 'Esperienza',
     projects: 'Progetti Personali',
-    ongoing: 'In corso',
     education: 'Formazione',
     skills: 'Competenze',
     languages: 'Lingue',

@@ -19,7 +19,6 @@ export const en = {
     downloadPdf: 'Download PDF',
     experience: 'Experience',
     projects: 'Independent Projects',
-    ongoing: 'Ongoing',
     education: 'Education',
     skills: 'Skills',
     languages: 'Languages',

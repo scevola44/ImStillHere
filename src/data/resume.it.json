@@ -7,7 +7,7 @@
       "city": "Parma",
       "countryCode": "IT"
     },
-    "summary": "Full-Stack Developer con oltre 7 anni di esperienza in finanza ed e-commerce. Specializzato nello stack Microsoft, con un track record di modernizzazione di sistemi legacy e coordinamento di team cross-funzionali. Attualmente lavora come Developer Specialist presso Moltiply Group su applicazioni finanziarie di larga scala per i principali istituti bancari italiani. Nel tempo libero progetta e gestisce un'infrastruttura self-hosted personale, affiancando alle competenze di sviluppo un'esperienza concreta su sistemi, reti e sicurezza."
+    "summary": "Sono un Full-Stack Developer con oltre 7 anni di esperienza in finanza ed e-commerce. Sono specializzato nello stack Microsoft, con un track record di modernizzazione di sistemi legacy e coordinamento di team cross-funzionali. Oggi lavoro come Developer Specialist presso Moltiply Group su applicazioni finanziarie di larga scala per i principali istituti bancari italiani. Nel tempo libero progetto e gestisco un'infrastruttura self-hosted personale, che mi dà esperienza concreta su sistemi, reti e sicurezza."
   },
   "work": [
     {
@@ -70,13 +70,7 @@
       "name": "Home Lab e Infrastruttura Self-Hosted",
       "roles": ["Progettazione e amministrazione"],
       "location": "Parma, IT",
-      "highlights": [
-        "Progettazione, realizzazione e manutenzione di una piattaforma di virtualizzazione Proxmox (VM e container LXC) con ~20 servizi self-hosted, tra cui Gitea, n8n, Home Assistant, Immich, Paperless e Jellyfin. Gestione dell'intero ciclo di vita, dalla pianificazione e dimensionamento dell'hardware al deployment, agli aggiornamenti e ai backup.",
-        "Progettazione completa della rete: firewall OPNsense, segmentazione in VLAN su linea FTTH, reverse proxy (Nginx Proxy Manager), accesso SSH con chiavi e infrastruttura Wi-Fi. Architettura a esposizione minima, con i dati sensibili separati dai servizi esposti su internet.",
-        "Storage progettato per l'affidabilità: dischi in mirror su controller HBA con monitoraggio dello stato dei dischi, oltre alla gestione degli aggiornamenti Docker e al backup delle immagini.",
-        "Diagnosi di problemi che coinvolgono più livelli (timeout del proxy, errori di autenticazione SSH, guasti che attraversano più servizi), risalendo alla causa tra rete, host e applicazione.",
-        "Prototipi di integrazione sulla piattaforma: connessione Open Banking (PSD2) tramite Enable Banking, scelto confrontando gli aggregatori per costi, sostenibilità e rischi, e testata in sandbox; un bot Telegram containerizzato con Docker e integrato con Git; sperimentazioni con LLM locali (LM Studio) per RAG e ricerca semantica."
-      ],
+      "description": "Ho progettato, realizzato e gestisco una piattaforma di virtualizzazione Proxmox (VM e container LXC) che ospita circa 20 servizi self-hosted, tra cui Gitea, n8n, Home Assistant, Immich, Paperless e Jellyfin. Ne curo l'intero ciclo di vita, dalla pianificazione e dal dimensionamento dell'hardware al deployment, agli aggiornamenti e ai backup, con dischi in mirror su controller HBA e monitoraggio dello stato dei dischi a protezione dei dati.\n\nAnche la rete l'ho progettata da zero: firewall OPNsense, segmentazione in VLAN su linea FTTH, reverse proxy con Nginx Proxy Manager, accesso SSH con chiavi e infrastruttura Wi-Fi. È pensata per un'esposizione minima, così i dati sensibili restano separati da tutto ciò che è raggiungibile da internet. Quando qualcosa si rompe su più livelli, come timeout del proxy, errori di autenticazione SSH o guasti che coinvolgono più servizi, risalgo alla causa tra rete, host e applicazione.\n\nUso la piattaforma anche per sperimentare: un'integrazione Open Banking (PSD2) tramite Enable Banking, che ho scelto dopo aver confrontato gli aggregatori per costi, sostenibilità e rischi e ho testato in sandbox; un bot Telegram containerizzato con Docker e integrato con Git; LLM locali (LM Studio) per RAG e ricerca semantica.",
       "keywords": ["Proxmox", "LXC", "Docker", "OPNsense", "VLAN", "Nginx Proxy Manager", "Linux"]
     }
   ],

@@ -178,14 +178,16 @@ function formatPeriod(start: string, end: string, locale: SupportedLocale = 'en'
                     </p>
                   )}
                 </div>
-                <span class="font-mono text-xs tracking-widest uppercase text-accent/75 whitespace-nowrap">
-                  {item.startDate ? formatPeriod(item.startDate, item.endDate ?? 'present', lang) : t.resume.ongoing}
-                </span>
+                {item.startDate && (
+                  <span class="font-mono text-xs tracking-widest uppercase text-accent/75 whitespace-nowrap">
+                    {formatPeriod(item.startDate, item.endDate ?? 'present', lang)}
+                  </span>
+                )}
               </div>
 
-              {item.description && (
-                <p class="text-subtext font-body text-sm leading-relaxed mt-3">{item.description}</p>
-              )}
+              {item.description && item.description.split('\n\n').map((para) => (
+                <p class="text-subtext font-body text-sm leading-relaxed mt-3">{para}</p>
+              ))}
 
               {item.highlights && item.highlights.length > 0 && (
                 <ul class="list-disc list-outside ml-5 mt-3 space-y-1 text-subtext font-body text-sm">
