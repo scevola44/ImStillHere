@@ -14,6 +14,17 @@ interface WorkItem {
   skills?: string[];
 }
 
+interface ProjectItem {
+  name: string;
+  roles?: string[];
+  location?: string;
+  startDate?: string;
+  endDate?: string;
+  description?: string;
+  highlights?: string[];
+  keywords?: string[];
+}
+
 interface EducationItem {
   institution: string;
   area?: string;
@@ -43,6 +54,7 @@ interface Certificate {
 
 interface ResumeData {
   work?: WorkItem[];
+  projects?: ProjectItem[];
   education?: EducationItem[];
   skills?: SkillGroup[];
   languages?: Language[];
@@ -59,6 +71,7 @@ const { lang, resumeData, resumeUrl } = Astro.props;
 const t = getTranslations(lang);
 
 const work = (resumeData.work ?? []) as WorkItem[];
+const projects = (resumeData.projects ?? []) as ProjectItem[];
 const education = (resumeData.education ?? []) as EducationItem[];
 const skills = (resumeData.skills ?? []) as SkillGroup[];
 const languages = (resumeData.languages ?? []) as Language[];
@@ -137,6 +150,54 @@ function formatPeriod(start: string, end: string, locale: SupportedLocale = 'en'
               {item.skills && item.skills.length > 0 && (
                 <div class="flex flex-wrap gap-2 mt-4">
                   {item.skills.map((s) => (
+                    <span class="rounded-md text-[10px] px-2 md:px-3 py-1 bg-accent/5 border border-accent/10 text-accent/80 group-hover:border-accent/40 group-hover:text-accent">
+                      {s}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {/* Independent projects */}
+    {projects.length > 0 && (
+      <div class="mb-14">
+        <h3 class="text-maintext font-body text-[11px] uppercase tracking-[0.4em] ml-1 mb-6">{t.resume.projects}</h3>
+        <div class="space-y-4">
+          {projects.map((item) => (
+            <div class="resume-card bg-accent/5 border border-accent/10 p-4 md:p-6 rounded-2xl hover:border-accent/40 transition-all group">
+              <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-1 md:gap-4">
+                <div>
+                  <h4 class="text-xl font-heading font-bold text-maintext">{item.name}</h4>
+                  {(item.roles?.length || item.location) && (
+                    <p class="text-accent text-sm">
+                      {(item.roles ?? []).join(', ')}{item.roles?.length && item.location ? ' · ' : ''}{item.location}
+                    </p>
+                  )}
+                </div>
+                {item.startDate && (
+                  <span class="font-mono text-xs tracking-widest uppercase text-accent/75 whitespace-nowrap">
+                    {formatPeriod(item.startDate, item.endDate ?? 'present', lang)}
+                  </span>
+                )}
+              </div>
+
+              {item.description && item.description.split('\n\n').map((para) => (
+                <p class="text-subtext font-body text-sm leading-relaxed mt-3">{para}</p>
+              ))}
+
+              {item.highlights && item.highlights.length > 0 && (
+                <ul class="list-disc list-outside ml-5 mt-3 space-y-1 text-subtext font-body text-sm">
+                  {item.highlights.map((h) => <li>{h}</li>)}
+                </ul>
+              )}
+
+              {item.keywords && item.keywords.length > 0 && (
+                <div class="flex flex-wrap gap-2 mt-4">
+                  {item.keywords.map((s) => (
                     <span class="rounded-md text-[10px] px-2 md:px-3 py-1 bg-accent/5 border border-accent/10 text-accent/80 group-hover:border-accent/40 group-hover:text-accent">
                       {s}
                     </span>
