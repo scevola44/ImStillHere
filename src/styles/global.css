@@ -41,6 +41,7 @@
   /* Default Theme - Dark */
   :root,
   [data-theme="default-dark"] {
+    color-scheme: dark;
     --color-background: #0F0D29;
     --color-accent: #A78BFA;
     --color-maintext: #FFFFFF;
@@ -50,6 +51,7 @@
 
   /* Default Theme - Light */
   [data-theme="default-light"] {
+    color-scheme: light;
     --color-background: #F5F3FF;
     --color-accent: #7C3AED;
     --color-maintext: #1E1B4B;
@@ -59,6 +61,7 @@
 
   /* Strategic Architect - Dark */
   [data-theme="strategic-dark"] {
+    color-scheme: dark;
     --color-background: #0F172A;
     --color-accent: #38BDF8;
     --color-maintext: #F1F5F9;
@@ -68,6 +71,7 @@
 
   /* Strategic Architect - Light */
   [data-theme="strategic-light"] {
+    color-scheme: light;
     --color-background: #F8FAFC;
     --color-accent: #0284C7;
     --color-maintext: #0F172A;
@@ -77,6 +81,7 @@
 
   /* Modern Innovator - Dark */
   [data-theme="innovator-dark"] {
+    color-scheme: dark;
     --color-background: #0B0F0E;
     --color-accent: #BEF264;
     --color-maintext: #FFFFFF;
@@ -86,6 +91,7 @@
 
   /* Modern Innovator - Light */
   [data-theme="innovator-light"] {
+    color-scheme: light;
     --color-background: #F0FDF4;
     --color-accent: #06aa73;
     --color-maintext: #064E3B;
@@ -95,6 +101,7 @@
 
   /* Executive Minimalist - Dark */
   [data-theme="executive-dark"] {
+    color-scheme: dark;
     --color-background: #121212;
     --color-accent: #EAB308;
     --color-maintext: #FAFAF9;
@@ -104,6 +111,7 @@
 
   /* Executive Minimalist - Light */
   [data-theme="executive-light"] {
+    color-scheme: light;
     --color-background: #FCF8F1;
     --color-accent: #B45309;
     --color-maintext: #1C1917;
@@ -117,16 +125,22 @@
     @apply bg-accent text-background;
   }
 
+  html {
+    background-color: var(--color-background);
+  }
+
   body {
     @apply font-body antialiased text-maintext;
-    background: linear-gradient(
+    background-color: var(--color-background);
+    background-image: linear-gradient(
       135deg,
-      color-mix(in srgb, var(--color-background), black 16%) 0%,
+      color-mix(in srgb, var(--color-background) 84%, black) 0%,
       var(--color-background) 50%,
-      color-mix(in srgb, var(--color-background), white 16%) 100%
+      color-mix(in srgb, var(--color-background) 84%, white) 100%
     );
     background-attachment: scroll;
     min-height: 100vh;
+    min-height: 100dvh;
     transition: color 0.5s ease-in-out;
   }
 }
