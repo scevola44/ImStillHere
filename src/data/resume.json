@@ -1,26 +1,29 @@
 {
   "basics": {
     "name": "Alberto Bandini",
-    "label": "Software Developer",
+    "label": "Software Engineer Specialist",
     "email": "alberto.bandini.work@posteo.eu",
     "location": {
       "city": "Parma",
       "countryCode": "IT"
     },
-    "summary": "I'm a Full-Stack Developer with 7+ years of experience across finance and e-commerce. I specialise in the Microsoft stack, with a track record of modernising legacy systems and leading cross-functional teams. I currently work as Developer Specialist at Moltiply Group on large-scale financial applications for major banking clients. Outside work, I design and run my own self-hosted infrastructure, which gives me hands-on systems, networking and security experience."
+    "summary": "I have 8 years of experience in IT, 6 of them in software development, across e-commerce, banking and finance. At Moltiply Group I lead AI adoption in software development within a 15-person team and help coordinate AI work across teams. I design solutions, handle complex work independently, support the Software Engineering Lead and run technical discussions with stakeholders. I specialise in the Microsoft stack and have modernised legacy systems. In my own time I design and run a self-hosted infrastructure."
   },
   "work": [
     {
       "company": "Moltiply Group",
-      "position": "Developer Specialist",
+      "position": "Software Engineer Specialist",
       "location": "Remote · Milan, IT",
       "startDate": "2025-02",
       "endDate": "Present",
       "highlights": [
-        "Developing backend solutions for large-scale loan and document management platforms, with some of the biggest Italian banks among the clients.",
-        "Working primarily with .NET Framework, SQL Server, and Azure DevOps.",
-        "Spearheading the team's adoption of an agentic AI coding framework: coordinating with the team that builds it, attending all status meetings and giving feedback based on technical requirements and our day-to-day usage.",
-        "Operating with high autonomy within a ~10-person team, collaborating closely with external client teams."
+        "Lead the use of AI-assisted coding, agentic development and GenAI within a 15-person team, setting its standards.",
+        "Help coordinate AI work across teams, as part of a 10-person group that includes the in-house R&D team.",
+        "Cut development time with AI, especially on simple tasks.",
+        "Analyse and design software and automation solutions, including highly complex ones, and contribute to architecture and technology decisions.",
+        "Support the Software Engineering Lead: coach and assess less experienced colleagues, and also guide colleagues with longer company tenure.",
+        "Run technical discussions with stakeholders and write technical documentation, including advanced material.",
+        "Develop backend services (.NET Framework, SQL Server, Azure DevOps) for loan and document management platforms used by major Italian banks, with better performance tuning and prevention of critical issues."
       ],
       "skills": ["C#", ".NET", "SQL Server", "Azure DevOps"]
     },
@@ -86,6 +89,10 @@
   ],
   "skills": [
     {
+      "category": "Leadership & Coordination",
+      "keywords": ["Technical leadership", "AI adoption", "Cross-team coordination", "Stakeholder management", "Mentoring", "Software architecture", "Technical documentation"]
+    },
+    {
       "category": "Languages & Frameworks",
       "keywords": ["C#", ".NET", "Python", "SQL", "JavaScript", "Angular", "React", "Swift"]
     },
@@ -95,7 +102,7 @@
     },
     {
       "category": "Tools",
-      "keywords": ["Git", "SVN", "Azure", "Azure DevOps", "Gitea", "Office", "AI coding agents", "Local LLMs"]
+      "keywords": ["Git", "SVN", "Azure", "Azure DevOps", "Gitea", "Office", "AI-assisted and agentic development", "GenAI", "Local LLMs"]
     },
     {
       "category": "Methodologies",

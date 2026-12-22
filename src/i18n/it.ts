@@ -44,6 +44,6 @@ export const it: Translations = {
     description: 'Non esitare a scrivermi. Sono sempre disponibile per discutere nuovi progetti e opportunità.',
   },
   meta: {
-    description: 'Full-Stack Developer con oltre 7 anni di esperienza in finanza ed e-commerce.',
+    description: "Software Engineer Specialist con 8 anni di esperienza in IT: adozione dell'AI nello sviluppo, progettazione di soluzioni e guida tecnica.",
   },
 };

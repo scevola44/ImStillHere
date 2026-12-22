@@ -1,26 +1,29 @@
 {
   "basics": {
     "name": "Alberto Bandini",
-    "label": "Sviluppatore Software",
+    "label": "Software Engineer Specialist",
     "email": "alberto.bandini.work@posteo.eu",
     "location": {
       "city": "Parma",
       "countryCode": "IT"
     },
-    "summary": "Sono un Full-Stack Developer con oltre 7 anni di esperienza in finanza ed e-commerce. Sono specializzato nello stack Microsoft, con un track record di modernizzazione di sistemi legacy e coordinamento di team cross-funzionali. Oggi lavoro come Developer Specialist presso Moltiply Group su applicazioni finanziarie di larga scala per i principali istituti bancari italiani. Nel tempo libero progetto e gestisco un'infrastruttura self-hosted personale, che mi dà esperienza concreta su sistemi, reti e sicurezza."
+    "summary": "Ho 8 anni di esperienza in IT, di cui 6 nello sviluppo software, tra e-commerce, banking e finance. Oggi in Moltiply Group guido l'adozione dell'AI nello sviluppo in un team di 15 persone e collaboro al coordinamento delle attività AI tra team diversi. Progetto soluzioni, gestisco in autonomia attività anche complesse, supporto il Software Engineering Lead e curo il confronto tecnico con gli stakeholder. Specializzato nello stack Microsoft, ho modernizzato sistemi legacy. Nel tempo libero progetto e gestisco un'infrastruttura self-hosted."
   },
   "work": [
     {
       "company": "Moltiply Group",
-      "position": "Developer Specialist",
+      "position": "Software Engineer Specialist",
       "location": "Remoto · Milano, IT",
       "startDate": "2025-02",
       "endDate": "Present",
       "highlights": [
-        "Sviluppo di soluzioni backend per piattaforme di gestione prestiti e documenti su larga scala, con alcuni dei più grandi istituti bancari italiani tra i clienti.",
-        "Lavoro principalmente con .NET Framework, SQL Server e Azure DevOps.",
-        "Guida dell'adozione di un framework di sviluppo AI agentivo nel team: coordinamento con il team che lo sviluppa, partecipazione a tutti gli allineamenti e feedback basati sui requisiti tecnici e sull'uso quotidiano.",
-        "Operatività con elevata autonomia all'interno di un team di ~10 persone, in stretta collaborazione con i team tecnici dei clienti."
+        "Guido l'uso di coding assistito, agentic development e GenAI in un team di 15 persone, definendone gli standard.",
+        "Collaboro al coordinamento delle attività AI tra team diversi, in un gruppo di 10 persone con il team di R&D interno.",
+        "Con l'AI ho ridotto i tempi di sviluppo, soprattutto sui task semplici.",
+        "Analizzo e progetto soluzioni software e di automazione, anche di elevata complessità, e contribuisco alle scelte architetturali e tecnologiche.",
+        "Supporto il Software Engineering Lead: affianco e valuto le figure meno senior e affianco anche colleghi con maggiore anzianità.",
+        "Gestisco il confronto tecnico con gli stakeholder e produco documentazione tecnica, anche avanzata.",
+        "Sviluppo backend (.NET Framework, SQL Server, Azure DevOps) per piattaforme di gestione prestiti e documenti usate da grandi banche italiane, migliorando ottimizzazione delle performance e prevenzione delle criticità."
       ],
       "skills": ["C#", ".NET", "SQL Server", "Azure DevOps"]
     },
@@ -86,6 +89,10 @@
   ],
   "skills": [
     {
+      "category": "Leadership e Coordinamento",
+      "keywords": ["Guida tecnica", "Adozione dell'AI", "Coordinamento tra team", "Gestione stakeholder", "Mentoring", "Architettura software", "Documentazione tecnica"]
+    },
+    {
       "category": "Linguaggi e Framework",
       "keywords": ["C#", ".NET", "Python", "SQL", "JavaScript", "Angular", "React", "Swift"]
     },
@@ -95,7 +102,7 @@
     },
     {
       "category": "Strumenti",
-      "keywords": ["Git", "SVN", "Azure", "Azure DevOps", "Gitea", "Office", "Agenti AI per il coding", "LLM locali"]
+      "keywords": ["Git", "SVN", "Azure", "Azure DevOps", "Gitea", "Office", "Coding assistito e agentic development", "GenAI", "LLM locali"]
     },
     {
       "category": "Metodologie",
