@@ -7,8 +7,8 @@ import icon from 'astro-icon';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://scevola44.github.io',
-  base: '/ImStillHere/',
+  site: 'https://portfolio.albertobandini.eu',
+  base: '/',
   trailingSlash: 'ignore',
 
   i18n: {

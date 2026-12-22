@@ -4,7 +4,7 @@ Personal portfolio site for [Alberto Bandini](https://github.com/Scevola44).
 
 Built with [Astro](https://astro.build) + Tailwind CSS, based on the [`career-portfolio-template`](https://github.com/nbakh16/career-portfolio-template) by nbakh16.
 
-Deployed to GitHub Pages at https://scevola44.github.io/ImStillHere/
+Deployed to GitHub Pages at https://portfolio.albertobandini.eu/
 
 ## Editing content
 
@@ -29,7 +29,7 @@ To change the colour palette, edit `src/config.ts` and pick one of:
 
 ```sh
 npm install
-npm run dev      # runs the GitHub fetch then starts http://localhost:4321/ImStillHere/
+npm run dev      # runs the GitHub fetch then starts http://localhost:4321/
 ```
 
 ## Build & preview
