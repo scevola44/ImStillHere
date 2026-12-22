@@ -122,9 +122,8 @@
   ],
   "languages": [
     { "language": "Italian", "fluency": "Native" },
-    { "language": "English", "fluency": "Professional" },
-    { "language": "French", "fluency": "Elementary" },
-    { "language": "Russian", "fluency": "Rudimentary" }
+    { "language": "English", "fluency": "Proficient (C2)" },
+    { "language": "French", "fluency": "Elementary" }
   ],
   "certificates": [],
   "awards": []
