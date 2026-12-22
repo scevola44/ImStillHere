@@ -17,6 +17,11 @@ jobs:
       - name: Build resumes
         run: make -B -C resume
 
+      - name: Check the text of the built PDFs
+        run: |
+          apt-get update && apt-get install -y --no-install-recommends poppler-utils
+          make -C resume check
+
       - uses: actions/upload-artifact@v4
         with:
           name: resumes
@@ -26,6 +31,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Check the text of the committed PDFs
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+          make -C resume check
 
       - uses: actions/setup-node@v4
         with:
