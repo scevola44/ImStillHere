@@ -28,7 +28,7 @@
       "skills": ["C#", ".NET", "SQL Server", "Azure DevOps"]
     },
     {
-      "company": "Alten · cliente: gruppo italiano (200+ dipendenti)",
+      "company": "Alten · cliente: EQUITA Group",
       "position": "Consulente Full-Stack Developer",
       "location": "Remoto · Milano, IT",
       "startDate": "2024-06",
@@ -41,7 +41,7 @@
       "skills": ["C#", ".NET 8", "VB6"]
     },
     {
-      "company": "Alten · cliente: banca internazionale",
+      "company": "Alten · cliente: BNP Paribas",
       "position": "Consulente Full-Stack Developer",
       "location": "Remoto · Milano, IT",
       "startDate": "2023-02",
@@ -49,7 +49,7 @@
       "highlights": [
         "Sviluppo con .NET 6 e Angular in un ambiente con elevati requisiti di sicurezza (high security), riservatezza dei dati (high privacy) e alta disponibilità (high availability).",
         "Supporto all'estensione di software gestionali per clienti esterni.",
-        "Manutenzione di tool legacy interni privi di documentazione."
+        "Manutenzione di tool legacy interni."
       ],
       "skills": ["C#", ".NET 6", "Angular"]
     },
