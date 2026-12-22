@@ -34,8 +34,9 @@
       "startDate": "2023-02",
       "endDate": "2024-12",
       "highlights": [
-        "Sviluppo di applicazioni web con .NET 6 e Angular in un ambiente con elevati requisiti di sicurezza (high security), riservatezza dei dati (high privacy) e alta disponibilità (high availability).",
-        "Tutoring di nuovi membri del team, inclusi colleghi stranieri, facilitando la comunicazione tra personale italiano e internazionale."
+        "Sviluppo con .NET 6 e Angular in un ambiente con elevati requisiti di sicurezza (high security), riservatezza dei dati (high privacy) e alta disponibilità (high availability).",
+        "Supporto all'estensione di software gestionali per clienti esterni.",
+        "Manutenzione di tool legacy interni privi di documentazione."
       ],
       "skills": ["C#", ".NET 6", "Angular"]
     },
@@ -47,7 +48,8 @@
       "endDate": "2024-12",
       "highlights": [
         "Ho guidato personalmente la migrazione da VB6 a .NET 8, completata nel rispetto di scadenze strette nonostante requisiti molto complessi, con l'apprezzamento del cliente per il mio lavoro.",
-        "Lead Microsoft developer: guida del team sia nel coordinamento gestionale con il cliente sia nelle decisioni tecniche chiave."
+        "Lead Microsoft developer: guida del team sia nel coordinamento gestionale con il cliente sia nelle decisioni tecniche chiave.",
+        "Tutoring di nuovi membri del team, inclusi colleghi stranieri, facilitando la comunicazione tra personale italiano e internazionale."
       ],
       "skills": ["C#", ".NET 8", "VB6"]
     },

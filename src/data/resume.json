@@ -34,8 +34,9 @@
       "startDate": "2023-02",
       "endDate": "2024-12",
       "highlights": [
-        "Built web applications with .NET 6 and Angular in a high-security, high-privacy and high-availability environment.",
-        "Tutored new team members, including colleagues from abroad, facilitating communication between Italian and foreign staff."
+        "Developed with .NET 6 and Angular in a high-security, high-privacy and high-availability environment.",
+        "Helped extend business management software for external clients.",
+        "Maintained undocumented internal legacy tools."
       ],
       "skills": ["C#", ".NET 6", "Angular"]
     },
@@ -47,7 +48,8 @@
       "endDate": "2024-12",
       "highlights": [
         "Personally led a VB6 to .NET 8 migration, delivered on time against tight deadlines and very complex requirements; the client praised my work.",
-        "Lead Microsoft developer: led the team on both management coordination with the client and key technical decisions."
+        "Lead Microsoft developer: led the team on both management coordination with the client and key technical decisions.",
+        "Tutored new team members, including colleagues from abroad, facilitating communication between Italian and foreign staff."
       ],
       "skills": ["C#", ".NET 8", "VB6"]
     },
