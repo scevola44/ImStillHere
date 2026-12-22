@@ -60,7 +60,10 @@
 \newsavebox\hdrbox
 \newlength\bandheight
 \newcommand{\resumeheader}[3]{%
-  \sbox\hdrbox{\parbox[b]{\textwidth}{%
+  % build/photo.jpg is made by the Makefile when a profile picture exists.
+  \IfFileExists{build/photo.jpg}{\def\textshare{\dimexpr\textwidth-34mm\relax}}%
+    {\def\textshare{\textwidth}}%
+  \sbox\hdrbox{\parbox[b]{\textshare}{%
     {\namefont\fontsize{30}{32}\selectfont #1}\par\vspace{5pt}
     {\monofont\large\color{accent}\textcolor{pop}{>}\ #2\,%
       \tikz[baseline=-0.25ex]\fill[pop] (0,-0.2ex) rectangle (0.45em,1.6ex);}\par\vspace{8pt}
@@ -76,6 +79,14 @@
     \end{scope}
     \shade[left color=accent,right color=pop]
       ([yshift=-\bandheight]current page.north west) rectangle ([yshift=-\bandheight-1.3mm]current page.north east);
+    \IfFileExists{build/photo.jpg}{%
+      \coordinate (photo) at ([xshift=-31mm,yshift=-0.5*\bandheight]current page.north east);
+      \begin{scope}
+        \clip (photo) circle (14mm);
+        \node[inner sep=0pt] at (photo) {\includegraphics[width=28mm]{build/photo.jpg}};
+      \end{scope}
+      \draw[accent,line width=1pt] (photo) circle (14mm);
+    }{}%
   \end{tikzpicture}%
   \usebox\hdrbox\par
   \vspace{6mm}%

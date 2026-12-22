@@ -1,5 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import type { SupportedLocale } from '../i18n/utils';
 import { getTranslations } from '../i18n/utils';
 
@@ -26,17 +28,30 @@ interface Props {
 const { lang, data } = Astro.props;
 const t = getTranslations(lang);
 const { name, photoUrl, introHtml, resumeUrl, socials } = data;
+
+// An uploaded src/assets/profile.* wins over photoUrl (see src/assets/README.md).
+const uploads = Object.values(
+  import.meta.glob<{ default: ImageMetadata }>('../assets/profile.{jpg,jpeg,png,webp}', { eager: true }),
+);
+if (uploads.length > 1) throw new Error('Keep only one src/assets/profile.* file');
+const upload = uploads[0]?.default;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photoClass = 'w-full h-full object-cover';
 ---
 
 <section id="home" class="flex flex-col items-center justify-center section-container md:pt-30 gap-1 min-h-[80vh] text-center">
   <div class="relative group mb-2 reveal-content" style="animation-delay: 100ms;">
     <div class="balloon-float w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-accent overflow-hidden shadow-[0_0_50px_color-mix(in_srgb,var(--color-accent)_33%,transparent)]">
-      <img
-        src={photoUrl}
-        alt={name}
-        onerror={`this.onerror=null;this.src='${import.meta.env.BASE_URL.replace(/\/$/, '')}/placeholder.jpeg';`}
-        class="w-full h-full object-cover scale-110"
-      />
+      {upload ? (
+        <Image src={upload} alt={name} width={256} height={256} fit="cover" class={photoClass} />
+      ) : (
+        <img
+          src={`${base}/${photoUrl.replace(/^\//, '')}`}
+          alt={name}
+          onerror={`this.onerror=null;this.src='${base}/placeholder.jpeg';`}
+          class={`${photoClass} scale-110`}
+        />
+      )}
     </div>
     <div class="balloon-float absolute -z-10 top-0 left-0 w-full h-full bg-accent rounded-full blur-[80px] opacity-20"></div>
   </div>
