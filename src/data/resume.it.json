@@ -47,7 +47,7 @@
       "startDate": "2023-02",
       "endDate": "2024-06",
       "highlights": [
-        "Sviluppo con .NET 6 e Angular in un ambiente con elevati requisiti di sicurezza (high security), riservatezza dei dati (high privacy) e alta disponibilità (high availability).",
+        "Sviluppo con .NET 6 e Angular in un contesto bancario su larga scala.",
         "Supporto all'estensione di software gestionali per clienti esterni.",
         "Manutenzione di tool legacy interni."
       ],
