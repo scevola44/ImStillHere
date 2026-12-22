@@ -28,19 +28,28 @@
       "skills": ["C#", ".NET", "SQL Server", "Azure DevOps"]
     },
     {
-      "company": "Alten",
+      "company": "Alten · client: international bank",
       "position": "Consultant as Full-Stack Developer",
       "location": "Remote · Milan, IT",
       "startDate": "2023-02",
       "endDate": "2024-12",
       "highlights": [
-        "Worked as lead Microsoft developer.",
-        "Worked on two Finance clients on technologies ranging from VB6 to .NET 8.",
-        "Built web apps using Angular in conjunction with .NET APIs.",
-        "Tutored new team members, including colleagues from abroad, facilitating communication between Italian and foreign staff.",
-        "Led the team on both management coordination with the client and key technical decisions."
+        "Built web applications with .NET 6 and Angular in a high-security, high-privacy and high-availability environment.",
+        "Tutored new team members, including colleagues from abroad, facilitating communication between Italian and foreign staff."
       ],
-      "skills": ["C#", ".NET", "Angular", "Azure", "VB6"]
+      "skills": ["C#", ".NET 6", "Angular"]
+    },
+    {
+      "company": "Alten · client: Italian group (200+ employees)",
+      "position": "Consultant as Full-Stack Developer",
+      "location": "Remote · Milan, IT",
+      "startDate": "2023-02",
+      "endDate": "2024-12",
+      "highlights": [
+        "Personally led a VB6 to .NET 8 migration project, with tight deadlines and very complex requirements.",
+        "Lead Microsoft developer: led the team on both management coordination with the client and key technical decisions."
+      ],
+      "skills": ["C#", ".NET 8", "VB6"]
     },
     {
       "company": "7Pixel s.r.l.",
@@ -73,8 +82,8 @@
       "name": "Home Lab & Self-Hosted Infrastructure",
       "roles": ["Designer & Administrator"],
       "location": "Parma, IT",
-      "description": "I designed, built and maintain a Proxmox virtualisation platform (VMs and LXC containers) that runs around 20 self-hosted services, including Gitea, n8n, Home Assistant, Immich, Paperless and Jellyfin. I own the whole lifecycle, from planning and sizing the hardware to deployment, updates and backups, with mirrored disks on HBA controllers and disk-health monitoring keeping the data safe.\n\nI built the network end to end as well: an OPNsense firewall, VLAN segmentation on an FTTH line, reverse proxying with Nginx Proxy Manager, key-based SSH and the Wi-Fi infrastructure. It is designed for minimal exposure, so sensitive data stays separate from anything that faces the internet. When something breaks across layers, such as proxy timeouts, SSH authentication failures or faults that span several services, I trace it to the root cause through network, host and application.\n\nI also use the platform to prototype: an Open Banking (PSD2) integration through Enable Banking, which I chose after comparing aggregators on cost, viability and risk and tested in sandbox; a Dockerised Telegram bot integrated with Git; and local LLMs (LM Studio) for RAG and semantic search.",
-      "keywords": ["Proxmox", "LXC", "Docker", "OPNsense", "VLANs", "Nginx Proxy Manager", "Linux"]
+      "description": "I run a Proxmox platform using Docker, a reverse proxy and various automation services, and manage my home networking (firewall and router).\n\nI've also prototyped a PSD2 Open Banking integration, a Telegram bot on Docker and RAG with local LLMs.",
+      "keywords": ["Proxmox", "Docker", "Reverse proxy", "Automation", "Firewall & router"]
     }
   ],
   "education": [
