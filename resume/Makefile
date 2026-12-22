@@ -22,8 +22,10 @@ ifneq ($(PHOTOS),)
 	  -resize 600x600^ -gravity center -extent 600x600 -strip -quality 90 build/photo.jpg
 endif
 
+# The log goes to build/<name>.run.txt. Do not redirect to <name>.out, .log or .aux:
+# TeX writes those itself and the build fails.
 build/%.pdf: %.tex resume.cls photo
-	$(LATEXMK) -g $<
+	$(LATEXMK) -g $< >build/$*.run.txt 2>&1 || { tail -n 40 build/$*.run.txt; exit 1; }
 
 $(PUBLIC)/Alberto_Bandini-Resume.pdf: build/resume-en.pdf
 	cp $< $@

@@ -12,6 +12,9 @@ make check  # fails if key text cannot be extracted from the PDFs
 make clean  # removes build/
 ```
 
+The compiler output of each resume is in `build/<name>.run.txt`; its last lines
+are printed when the build fails, so there is no need to redirect it by hand.
+
 Needs a TeX distribution with `latexmk` and LuaLaTeX from TeX Live 2025 or later
 (e.g. a current MacTeX). TeX Live 2023 (LuaTeX 1.17) produces PDFs that look
 right but whose text is extracted one letter at a time, which breaks ATS parsing.
