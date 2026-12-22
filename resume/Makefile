@@ -2,7 +2,7 @@ PUBLIC := ../public
 LATEXMK := latexmk -lualatex -interaction=nonstopmode -halt-on-error -outdir=build
 
 # The profile picture is optional. See ../src/assets/README.md.
-PHOTOS := $(wildcard $(addprefix ../src/assets/profile.,jpg jpeg png webp))
+PHOTOS := $(wildcard $(addprefix ../src/assets/profile.,jpg jpeg png webp JPG JPEG PNG WEBP))
 ifneq ($(word 2,$(PHOTOS)),)
 $(error Keep only one profile picture: $(PHOTOS))
 endif

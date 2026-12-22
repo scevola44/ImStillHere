@@ -31,7 +31,7 @@ const { name, photoUrl, introHtml, resumeUrl, socials } = data;
 
 // An uploaded src/assets/profile.* wins over photoUrl (see src/assets/README.md).
 const uploads = Object.values(
-  import.meta.glob<{ default: ImageMetadata }>('../assets/profile.{jpg,jpeg,png,webp}', { eager: true }),
+  import.meta.glob<{ default: ImageMetadata }>('../assets/profile.{jpg,jpeg,png,webp,JPG,JPEG,PNG,WEBP}', { eager: true }),
 );
 if (uploads.length > 1) throw new Error('Keep only one src/assets/profile.* file');
 const upload = uploads[0]?.default;
