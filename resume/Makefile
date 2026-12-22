@@ -1,7 +1,7 @@
 PUBLIC := ../public
 LATEXMK := latexmk -lualatex -interaction=nonstopmode -halt-on-error -outdir=build
 
-.PHONY: all clean
+.PHONY: all check clean
 all: $(PUBLIC)/Alberto_Bandini-Resume.pdf $(PUBLIC)/Alberto_Bandini-Resume-IT.pdf
 
 build/%.pdf: %.tex resume.cls
@@ -12,6 +12,9 @@ $(PUBLIC)/Alberto_Bandini-Resume.pdf: build/resume-en.pdf
 
 $(PUBLIC)/Alberto_Bandini-Resume-IT.pdf: build/resume-it.pdf
 	cp $< $@
+
+check:
+	sh check-text.sh $(PUBLIC)/Alberto_Bandini-Resume.pdf $(PUBLIC)/Alberto_Bandini-Resume-IT.pdf
 
 clean:
 	rm -rf build
