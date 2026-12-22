@@ -5,7 +5,7 @@
 \ProvidesClass{resume}[2026/12/15 Single-column resume]
 \LoadClass[10pt,a4paper]{article}
 
-\RequirePackage[hmargin=17mm,top=11mm,bottom=11mm]{geometry}
+\RequirePackage[hmargin=17mm,top=10mm,bottom=9mm]{geometry}
 \RequirePackage{fontspec}
 \RequirePackage{xcolor}
 \RequirePackage{fontawesome5}
@@ -42,9 +42,9 @@
 % ---------- Sections: "// experience ────────" ----------
 \titleformat{\section}{\monofont\large\bfseries\color{accent}}{}{0pt}
   {\textcolor{pop}{//}\,\MakeLowercase{#1}\hspace{0.6em}{\color{line}\leaders\vrule height 0.42em depth -0.32em\hfill}}
-\titlespacing*{\section}{0pt}{8pt}{3.5pt}
+\titlespacing*{\section}{0pt}{5pt}{2.5pt}
 
-\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2.5pt,parsep=0pt,
+\setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,
   label={\tikz[baseline=-0.55ex]\fill[accent] (0,0) circle (1.4pt);}}
 
 % ---------- Small pieces ----------
@@ -68,7 +68,7 @@
     {\monofont\large\color{accent}\textcolor{pop}{>}\ #2\,%
       \tikz[baseline=-0.25ex]\fill[pop] (0,-0.2ex) rectangle (0.45em,1.6ex);}\par\vspace{8pt}
     {\small #3}}}%
-  \setlength\bandheight{\dimexpr 11mm+\ht\hdrbox+\dp\hdrbox+5mm\relax}%
+  \setlength\bandheight{\dimexpr 10mm+\ht\hdrbox+\dp\hdrbox+4mm\relax}%
   \begin{tikzpicture}[remember picture,overlay]
     \fill[band] (current page.north west) rectangle ([yshift=-\bandheight]current page.north east);
     \begin{scope}
@@ -89,7 +89,7 @@
     }{}%
   \end{tikzpicture}%
   \usebox\hdrbox\par
-  \vspace{6mm}%
+  \vspace{4.5mm}%
 }
 \newcommand{\contact}[2]{\mbox{\textcolor{accent}{\faIcon{#1}}\,\ #2}}
 \newcommand{\contactsep}{\hspace{1.3em}}
@@ -97,13 +97,13 @@
 % ---------- Entries ----------
 % \job{position}{company}{location}{dates}
 \newcommand{\job}[4]{%
-  \par\addvspace{6pt}
+  \par\addvspace{3.5pt}
   {\bfseries\large #1}\hfill\pill{#4}\par\nopagebreak\vspace{1pt}
   {\bfseries\color{accent}#2}{\color{muted}\enspace·\enspace#3}\par\nopagebreak
 }
 % \project{name}{role}: undated entry on a single line, followed by a short paragraph
 \newcommand{\project}[2]{%
-  \par\addvspace{6pt}
+  \par\addvspace{3.5pt}
   {\bfseries\large #1}{\color{muted}\enspace·\enspace#2}\par\nopagebreak\vspace{2pt}
 }
 % \degree{title}{school}{year}
@@ -118,7 +118,7 @@
   \par\noindent
   \parbox[t]{38mm}{\raggedright\leavevmode\monofont\small\color{muted}\strut\MakeLowercase{#1}}%
   \parbox[t]{\dimexpr\textwidth-38mm\relax}{\raggedright\leavevmode\lineskip=3pt
-    \clist_map_inline:nn {#2} {\chip{##1}\hspace{3pt plus 1pt}}\strut}\par\vspace{2.5pt}
+    \clist_map_inline:nn {#2} {\chip{##1}\hspace{3pt plus 1pt}}\strut}\par\vspace{1pt}
 }
 \ExplSyntaxOff
 
