@@ -3,7 +3,7 @@
   "photoUrl": "favicon.svg",
   "intro": "Ho 8 anni di esperienza in IT, di cui 6 nello sviluppo software, tra e-commerce, banking e finance. Oggi in Moltiply Group guido l'adozione dell'AI nello sviluppo in un team di 15 persone e collaboro al coordinamento delle attività AI tra team diversi. Progetto soluzioni, gestisco in autonomia attività anche complesse, supporto il Software Engineering Lead e curo il confronto tecnico con gli stakeholder. Specializzato nello stack Microsoft, ho modernizzato sistemi legacy. Nel tempo libero progetto e gestisco un'infrastruttura self-hosted.",
   "introHtml": "Ho <span class='text-white font-bold'>8 anni</span> di esperienza in IT, di cui 6 nello sviluppo software, tra e-commerce, banking e finance. Oggi in Moltiply Group <span class='text-white font-bold'>guido l'adozione dell'AI nello sviluppo</span> in un team di 15 persone e collaboro al coordinamento delle attività AI tra team diversi. Progetto soluzioni, gestisco in autonomia attività anche complesse, supporto il Software Engineering Lead e curo il confronto tecnico con gli stakeholder. Specializzato nello <span class='text-white font-bold'>stack Microsoft</span>, ho modernizzato sistemi legacy. Nel tempo libero progetto e gestisco un'<span class='text-white font-bold'>infrastruttura self-hosted</span>.",
-  "webpageTitle": "Alberto Bandini — .NET Software Engineer",
+  "webpageTitle": "Alberto Bandini — Software Engineer",
   "resumeUrl": "/ImStillHere/Alberto_Bandini-Resume-IT.pdf",
   "socials": [
     { "name": "GitHub", "url": "https://github.com/Scevola44", "icon": "mdi:github", "showInContact": true },

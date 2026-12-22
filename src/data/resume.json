@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Alberto Bandini",
-    "label": ".NET Software Engineer Specialist",
+    "label": "Software Engineer Specialist",
     "email": "alberto.bandini.work@posteo.eu",
     "location": {
       "city": "Parma",
@@ -12,7 +12,7 @@
   "work": [
     {
       "company": "Moltiply Group",
-      "position": ".NET Software Engineer Specialist",
+      "position": "Software Engineer Specialist",
       "location": "Remote · Milan, IT",
       "startDate": "2025-02",
       "endDate": "Present",

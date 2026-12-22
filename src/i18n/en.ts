@@ -42,7 +42,7 @@ export const en = {
     description: "Feel free to reach out. I'm always open to discussing new projects and opportunities.",
   },
   meta: {
-    description: ".NET Software Engineer Specialist with 8 years in IT: AI adoption in software development, solution design and technical leadership.",
+    description: "Software Engineer Specialist with 8 years in IT: AI adoption in software development, solution design and technical leadership.",
   },
 } as const;
 
