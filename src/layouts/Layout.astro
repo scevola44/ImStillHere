@@ -18,11 +18,11 @@ const description = descriptionProp ?? t.meta.description;
 const baseTheme = SITE_CONFIG.baseTheme;
 const defaultTheme = `${baseTheme}-dark`;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const baseUrl = import.meta.env.BASE_URL; // e.g. '/ImStillHere/'
+const baseUrl = import.meta.env.BASE_URL; // e.g. '/'
 const faviconHref = `${base}/favicon.ico`;
 const canonicalUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : '';
 const ogImage = image ?? (Astro.site ? new URL(`${base}/placeholder.jpeg`, Astro.site).toString() : '');
-const siteRoot = Astro.site ? `${Astro.site.origin}${baseUrl}` : `https://scevola44.github.io${baseUrl}`;
+const siteRoot = Astro.site ? `${Astro.site.origin}${baseUrl}` : `https://portfolio.albertobandini.eu${baseUrl}`;
 ---
 
 <!doctype html>
