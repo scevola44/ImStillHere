@@ -28,23 +28,10 @@
       "skills": ["C#", ".NET", "SQL Server", "Azure DevOps"]
     },
     {
-      "company": "Alten · client: international bank",
-      "position": "Consultant as Full-Stack Developer",
-      "location": "Remote · Milan, IT",
-      "startDate": "2023-02",
-      "endDate": "2024-12",
-      "highlights": [
-        "Developed with .NET 6 and Angular in a high-security, high-privacy and high-availability environment.",
-        "Helped extend business management software for external clients.",
-        "Maintained undocumented internal legacy tools."
-      ],
-      "skills": ["C#", ".NET 6", "Angular"]
-    },
-    {
       "company": "Alten · client: Italian group (200+ employees)",
       "position": "Consultant as Full-Stack Developer",
       "location": "Remote · Milan, IT",
-      "startDate": "2023-02",
+      "startDate": "2024-06",
       "endDate": "2024-12",
       "highlights": [
         "Personally led a VB6 to .NET 8 migration, delivered on time against tight deadlines and very complex requirements; the client praised my work.",
@@ -52,6 +39,19 @@
         "Tutored new team members, including colleagues from abroad, facilitating communication between Italian and foreign staff."
       ],
       "skills": ["C#", ".NET 8", "VB6"]
+    },
+    {
+      "company": "Alten · client: international bank",
+      "position": "Consultant as Full-Stack Developer",
+      "location": "Remote · Milan, IT",
+      "startDate": "2023-02",
+      "endDate": "2024-06",
+      "highlights": [
+        "Developed with .NET 6 and Angular in a high-security, high-privacy and high-availability environment.",
+        "Helped extend business management software for external clients.",
+        "Maintained undocumented internal legacy tools."
+      ],
+      "skills": ["C#", ".NET 6", "Angular"]
     },
     {
       "company": "7Pixel s.r.l.",
