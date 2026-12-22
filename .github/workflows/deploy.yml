@@ -15,11 +15,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Built here so that a new profile picture reaches the PDFs without a local TeX.
+  resume:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: apt-get update && apt-get install -y --no-install-recommends imagemagick poppler-utils
+
+      - name: Build resumes
+        run: make -B -C resume
+
+      - name: Check the text of the PDFs
+        run: make -C resume check
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resumes
+          path: public/*.pdf
+
   build:
+    needs: resume
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Use the freshly built resumes
+        uses: actions/download-artifact@v4
+        with:
+          name: resumes
+          path: public
 
       - name: Setup Node
         uses: actions/setup-node@v4

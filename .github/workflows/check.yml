@@ -14,13 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install tools
+        run: apt-get update && apt-get install -y --no-install-recommends imagemagick poppler-utils
+
       - name: Build resumes
         run: make -B -C resume
 
       - name: Check the text of the built PDFs
-        run: |
-          apt-get update && apt-get install -y --no-install-recommends poppler-utils
-          make -C resume check
+        run: make -C resume check
 
       - uses: actions/upload-artifact@v4
         with:
