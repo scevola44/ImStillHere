@@ -101,6 +101,12 @@
   {\bfseries\large #1}\hfill\pill{#4}\par\nopagebreak\vspace{1pt}
   {\bfseries\color{accent}#2}{\color{muted}\enspace·\enspace#3}\par\nopagebreak
 }
+% \client{client and scope}{role}{dates}: one engagement inside a \job
+\newcommand{\client}[3]{%
+  \par\addvspace{3pt}
+  {\bfseries #1}{\color{muted}\enspace·\enspace}{\color{accent}#2}\hfill
+  {\monofont\small\color{muted}#3}\par\nopagebreak
+}
 % \project{name}{role}: undated entry on a single line, followed by a short paragraph
 \newcommand{\project}[2]{%
   \par\addvspace{3.5pt}
@@ -122,9 +128,9 @@
 }
 \ExplSyntaxOff
 
-% \lang{language}{level}{dots out of 5}; put four in a row
+% \lang{language}{level}{dots out of 5}; put three in a row
 \newcommand{\lang}[3]{%
-  \parbox[t]{0.25\textwidth}{%
+  \parbox[t]{0.333\textwidth}{%
     {\bfseries #1}\enspace
     \tikz[baseline=-0.55ex]{\foreach \i in {1,...,5}{%
       \ifnum\i>#3\relax\fill[line] (\i*7.5pt,0) circle (2.4pt);%
